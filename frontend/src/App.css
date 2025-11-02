@@ -1,34 +1,158 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Hero Section Styles */
+.hero-gradient {
+  background: radial-gradient(circle at 30% 50%, rgba(0, 255, 198, 0.15) 0%, transparent 50%),
+              radial-gradient(circle at 70% 50%, rgba(30, 213, 166, 0.1) 0%, transparent 50%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Button Styles */
+.btn-primary {
+  background: linear-gradient(135deg, #00FFC6 0%, #1ED5A6 100%);
+  color: #0A0F0F;
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 255, 198, 0.4);
 }
 
-.App-link {
-    color: #61dafb;
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid #00FFC6;
+  color: #00FFC6;
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  transition: all 0.2s;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.btn-secondary:hover {
+  background: rgba(0, 255, 198, 0.1);
+  box-shadow: 0 0 20px rgba(0, 255, 198, 0.3);
+}
+
+/* Card Styles */
+.card-hover {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 255, 198, 0.2);
+}
+
+/* Input Styles */
+.input-glow:focus {
+  outline: none;
+  border-color: #00FFC6;
+  box-shadow: 0 0 0 3px rgba(0, 255, 198, 0.1);
+}
+
+/* Meditation Timer Circle */
+.timer-circle {
+  position: relative;
+  width: 200px;
+  height: 200px;
+}
+
+.timer-circle svg {
+  transform: rotate(-90deg);
+}
+
+.timer-circle circle {
+  fill: none;
+  stroke-width: 8;
+}
+
+.timer-progress {
+  stroke: url(#timer-gradient);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+
+/* Audio Visualizer */
+.visualizer-bar {
+  background: linear-gradient(180deg, #00FFC6 0%, #1ED5A6 100%);
+  border-radius: 4px;
+  transition: height 0.1s ease;
+}
+
+/* Chat Bubble */
+.chat-user {
+  background: linear-gradient(135deg, #00FFC6 0%, #1ED5A6 100%);
+  color: #0A0F0F;
+  border-radius: 1rem 1rem 0.25rem 1rem;
+}
+
+.chat-ai {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 198, 0.2);
+  border-radius: 1rem 1rem 1rem 0.25rem;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(10, 15, 15, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 255, 198, 0.1);
+}
+
+/* Footer */
+.footer-dots {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.footer-dot {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #00FFC6;
+  border-radius: 50%;
+  opacity: 0.3;
+  animation: float 8s ease-in-out infinite;
+}
+
+/* 3D Orb Container */
+.orb-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, rgba(0, 255, 198, 0.2) 0%, rgba(30, 213, 166, 0.1) 100%);
+  border: 1px solid rgba(0, 255, 198, 0.3);
+  border-radius: 2rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #00FFC6;
+}
+
+/* Loader */
+.loader {
+  border: 3px solid rgba(0, 255, 198, 0.1);
+  border-top: 3px solid #00FFC6;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
